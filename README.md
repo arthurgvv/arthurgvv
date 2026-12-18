@@ -13,7 +13,7 @@ Data Engineering • SQL • ETL • Data Modeling • Databricks • Medallion 
 
 Sou o **Arthur**, tenho 25 anos, moro em Belo Horizonte e sou profissional em formação na área de **Engenharia de Dados**, com foco na construção de pipelines confiáveis, na modelagem de dados e na entrega de informações consistentes para análise e tomada de decisão.
 
-* Estudante de **Engenharia de Software** na [PUC Minas](https://www.pucminas.br/) (5º período).
+* Estudante de **Engenharia de Software** na [PUC Minas](https://www.pucminas.br/) (6º período).
 * Trabalho principalmente com **SQL**, **Python** e **PySpark** no **Databricks**, e uso **Power BI** para visualização de dados.
 * Organizo dados na **arquitetura Medallion** (Bronze → Silver → Gold), com processos de **ETL**, ingestão e transformação.
 * Interessado em **modelagem de dados**, **qualidade e consistência** dos dados e boas práticas de pipeline.

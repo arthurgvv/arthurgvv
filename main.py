@@ -56,7 +56,7 @@ PROFILE = [
     ("name", "Arthur Goncalves"),
     ("age", "25"),
     ("location", "Belo Horizonte, MG - Brasil"),
-    ("education", "Eng. de Software @ PUC Minas (5o periodo)"),
+    ("education", "Eng. de Software @ PUC Minas (6o periodo)"),
     ("role", "Data Engineer (em formacao)"),
     ("languages", "SQL, Python, PySpark"),
     ("platform", "Databricks"),
