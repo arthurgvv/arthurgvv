@@ -9,12 +9,12 @@
 <!--END_SECTION:terminal-->
 
 
-Data Engineering • SQL • ETL • Data Modeling • Databricks • Medallion Architecture
+Data Engineering • SQL • ETL • Data Modeling • Databricks • Medallion Architecture • Power BI
 
 Sou o **Arthur**, tenho 25 anos, moro em Belo Horizonte e sou profissional em formação na área de **Engenharia de Dados**, com foco na construção de pipelines confiáveis, na modelagem de dados e na entrega de informações consistentes para análise e tomada de decisão.
 
 * Estudante de **Engenharia de Software** na [PUC Minas](https://www.pucminas.br/) (5º período).
-* Trabalho principalmente com **SQL**, **Python** e **PySpark** no **Databricks**.
+* Trabalho principalmente com **SQL**, **Python** e **PySpark** no **Databricks**, e uso **Power BI** para visualização de dados.
 * Organizo dados na **arquitetura Medallion** (Bronze → Silver → Gold), com processos de **ETL**, ingestão e transformação.
 * Interessado em **modelagem de dados**, **qualidade e consistência** dos dados e boas práticas de pipeline.
 * Também desenvolvo com **Java**, **JavaScript**, **React**, **Vue.js** e **Node.js**.
@@ -29,6 +29,7 @@ Sou o **Arthur**, tenho 25 anos, moro em Belo Horizonte e sou profissional em fo
 [![PostgreSQL, Python](https://skillicons.dev/icons?i=postgres,py)](https://skillicons.dev)
 <img src="./assets/icons/databricks.svg" width="48" alt="Databricks" title="Databricks">
 <img src="./assets/icons/apachespark.svg" width="48" alt="PySpark" title="PySpark">
+<img src="./assets/icons/powerbi.svg" width="48" alt="Power BI" title="Power BI">
 
 **Desenvolvimento**
 
