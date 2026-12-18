@@ -17,7 +17,7 @@ Sou o **Arthur**, tenho 25 anos, moro em Belo Horizonte e sou profissional em fo
 * Trabalho principalmente com **SQL**, **Python** e **PySpark** no **Databricks**, e uso **Power BI** para visualização de dados.
 * Organizo dados na **arquitetura Medallion** (Bronze → Silver → Gold), com processos de **ETL**, ingestão e transformação.
 * Interessado em **modelagem de dados**, **qualidade e consistência** dos dados e boas práticas de pipeline.
-* Também desenvolvo com **Java**, **JavaScript**, **React**, **Vue.js** e **Node.js**.
+* Também desenvolvo com **Java**, **JavaScript**, **React**, **Vue.js**, **Node.js** e **Flutter/Dart**.
 * Portfólio: [arthurgoncalves.vercel.app](https://arthurgoncalves.vercel.app)
 * LinkedIn: [in/arthur-goncalves-62b15232a](https://www.linkedin.com/in/arthur-goncalves-62b15232a/)
 * Email: [arthurgvkj@gmail.com](mailto:arthurgvkj@gmail.com)
@@ -33,7 +33,7 @@ Sou o **Arthur**, tenho 25 anos, moro em Belo Horizonte e sou profissional em fo
 
 **Desenvolvimento**
 
-[![Java, JavaScript, HTML, CSS, React, Vue, Node.js, C](https://skillicons.dev/icons?i=java,js,html,css,react,vue,nodejs,c)](https://skillicons.dev)
+[![Java, JavaScript, HTML, CSS, React, Vue, Node.js, Flutter, Dart, C](https://skillicons.dev/icons?i=java,js,html,css,react,vue,nodejs,flutter,dart,c)](https://skillicons.dev)
 
 **Ferramentas**
 

@@ -62,7 +62,7 @@ PROFILE = [
     ("platform", "Databricks"),
     ("architecture", "Medallion: Bronze > Silver > Gold"),
     ("focus", "ETL, Modelagem, Ingestao de dados"),
-    ("dev", "Java, JavaScript, React, Vue, Node.js, C"),
+    ("dev", "Java, JavaScript, React, Vue, Node.js, Flutter, C"),
     ("tools", "Docker, Git, GitHub, pgAdmin"),
     ("linkedin", "in/arthur-goncalves-62b15232a"),
     ("portfolio", "arthurgoncalves.vercel.app"),
